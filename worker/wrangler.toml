@@ -1,0 +1,11 @@
+name = "verifeedworker"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CASPER_RPC_URL = "https://node.testnet.casper.network/rpc"
+CASPER_CHAIN = "casper-test"
+VERIFEED_CONTRACT_HASH = "hash-c70ea5bdabe10c5a502ea195aa90d34534036e3a2cfb761e08a4925c2bc9e3c4"
+SETTLEMENT_PAYMENT_MOTES = "1000000000"
+HOT_WALLET_KEY_ALGO = "SECP256K1"

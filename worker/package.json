@@ -1,0 +1,21 @@
+{
+  "name": "verifeed-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "e2e:testnet": "node scripts/testnet-e2e.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "hono": "^4.5.0",
+    "casper-js-sdk": "^5.0.12"
+  },
+  "devDependencies": {
+    "wrangler": "^3.78.0",
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "typescript": "^5.7.2"
+  }
+}
