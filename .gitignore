@@ -1,6 +1,4 @@
 node_modules/
-.env
-.env.local
 *.pem
 *.key
 .wrangler/
@@ -9,3 +7,4 @@ target/
 .DS_Store
 *.log
 .dev.vars
+config.bat

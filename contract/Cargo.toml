@@ -1,0 +1,33 @@
+[package]
+name = "verifeed"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+odra = "2.8"
+
+[build-dependencies]
+odra-build = "2.8"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+odra-build = "2.8"
+
+[[bin]]
+name = "verifeed_build_contract"
+path = "bin/build_contract.rs"
+test = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+codegen-units = 1
+debug = false
+debug-assertions = false
+incremental = false
+lto = true
+opt-level = "z"
+overflow-checks = true
+panic = "abort"
+rpath = false
+strip = true 
